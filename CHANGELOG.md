@@ -4,12 +4,13 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-24)
+## Unreleased (2026-12-28)
 
 <section class="bug-fixes">
 
 ### Bug Fixes
 
+-   [`f05c524`](https://github.com/stdlib-js/stdlib/commit/f05c524f285ef8b7f215987930ceb2060a689c13) - compute values from `start` to avoid rounding errors in `iter/unitspace` [(#17933)](https://github.com/stdlib-js/stdlib/pull/17933)
 -   [`ebec084`](https://github.com/stdlib-js/stdlib/commit/ebec0844648d51499375251f2da71a7016528245) - clamp only the upper bound and clean-up [(#16108)](https://github.com/stdlib-js/stdlib/pull/16108)
 -   [`691b9cb`](https://github.com/stdlib-js/stdlib/commit/691b9cb782141124b7225537058b6345888631de) - disallow number objects [(#13094)](https://github.com/stdlib-js/stdlib/pull/13094)
 
@@ -17,12 +18,25 @@
 
 <!-- /.bug-fixes -->
 
+<section class="issues">
+
+### Closed Issues
+
+This release closes the following issue:
+
+[#17932](https://github.com/stdlib-js/stdlib/issues/17932)
+
+</section>
+
+<!-- /.issues -->
+
 <section class="commits">
 
 ### Commits
 
 <details>
 
+-   [`f05c524`](https://github.com/stdlib-js/stdlib/commit/f05c524f285ef8b7f215987930ceb2060a689c13) - **fix:** compute values from `start` to avoid rounding errors in `iter/unitspace` [(#17933)](https://github.com/stdlib-js/stdlib/pull/17933) _(by Abhay Siri A M, Athan Reines)_
 -   [`b47f708`](https://github.com/stdlib-js/stdlib/commit/b47f70802b184342a8ae99b8a8555a279dc74ec6) - **docs:** update namespace table of contents [(#16918)](https://github.com/stdlib-js/stdlib/pull/16918) _(by stdlib-bot)_
 -   [`2e78ccf`](https://github.com/stdlib-js/stdlib/commit/2e78ccf874ec1db7b55a753538edb3a494490a00) - **docs:** fix descriptions [(#16835)](https://github.com/stdlib-js/stdlib/pull/16835) _(by Philipp Burckhardt)_
 -   [`0c06626`](https://github.com/stdlib-js/stdlib/commit/0c06626a9d809646f1ee63cc3d5b1214856accf2) - **docs:** update examples and clean-up [(#16598)](https://github.com/stdlib-js/stdlib/pull/16598) _(by Philipp Burckhardt)_
@@ -48,8 +62,10 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
+-   Abhay Siri A M
+-   Athan Reines
 -   Philipp Burckhardt
 
 </section>
