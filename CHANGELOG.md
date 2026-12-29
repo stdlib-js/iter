@@ -4,12 +4,13 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-28)
+## Unreleased (2026-12-29)
 
 <section class="bug-fixes">
 
 ### Bug Fixes
 
+-   [`7c49f2c`](https://github.com/stdlib-js/stdlib/commit/7c49f2c843fa240adcc0a74bd641798d12d635ea) - return current elements for allowed duplicates [(#17929)](https://github.com/stdlib-js/stdlib/pull/17929)
 -   [`f05c524`](https://github.com/stdlib-js/stdlib/commit/f05c524f285ef8b7f215987930ceb2060a689c13) - compute values from `start` to avoid rounding errors in `iter/unitspace` [(#17933)](https://github.com/stdlib-js/stdlib/pull/17933)
 -   [`ebec084`](https://github.com/stdlib-js/stdlib/commit/ebec0844648d51499375251f2da71a7016528245) - clamp only the upper bound and clean-up [(#16108)](https://github.com/stdlib-js/stdlib/pull/16108)
 -   [`691b9cb`](https://github.com/stdlib-js/stdlib/commit/691b9cb782141124b7225537058b6345888631de) - disallow number objects [(#13094)](https://github.com/stdlib-js/stdlib/pull/13094)
@@ -36,6 +37,7 @@ This release closes the following issue:
 
 <details>
 
+-   [`7c49f2c`](https://github.com/stdlib-js/stdlib/commit/7c49f2c843fa240adcc0a74bd641798d12d635ea) - **fix:** return current elements for allowed duplicates [(#17929)](https://github.com/stdlib-js/stdlib/pull/17929) _(by Ujjwal Verma)_
 -   [`52d8d58`](https://github.com/stdlib-js/stdlib/commit/52d8d585c2077800b9cb91008f3a7e6cf5afdb0b) - **docs:** update related packages sections [(#17886)](https://github.com/stdlib-js/stdlib/pull/17886) _(by stdlib-bot)_
 -   [`f05c524`](https://github.com/stdlib-js/stdlib/commit/f05c524f285ef8b7f215987930ceb2060a689c13) - **fix:** compute values from `start` to avoid rounding errors in `iter/unitspace` [(#17933)](https://github.com/stdlib-js/stdlib/pull/17933) _(by Abhay Siri A M, Athan Reines)_
 -   [`b47f708`](https://github.com/stdlib-js/stdlib/commit/b47f70802b184342a8ae99b8a8555a279dc74ec6) - **docs:** update namespace table of contents [(#16918)](https://github.com/stdlib-js/stdlib/pull/16918) _(by stdlib-bot)_
@@ -63,11 +65,12 @@ This release closes the following issue:
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Abhay Siri A M
 -   Athan Reines
 -   Philipp Burckhardt
+-   Ujjwal Verma
 
 </section>
 
